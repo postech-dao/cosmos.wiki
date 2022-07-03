@@ -6,7 +6,7 @@ https://docs.junonetwork.io/smart-contracts-and-junod-development/tutorial-erc-2
 https://docs.cosmwasm.com/dev-academy/basics/environment#setup-wasmd-and-wallet
 
 ### Troubleshooting
-* For Mac M1 machine, we need to run the following command.
+* The original optimizer does not work well in Mac M1. For Mac M1 machine, we need to run the following command.
 ```
 docker run --rm -v "$(pwd)":/code \ 
   --mount type=volume,source="$(basename "$(pwd)")_cache",target=/code/target \
