@@ -4,3 +4,4 @@ Welcome to the cosmos wiki!
 
 # Cosmos
 ## Meeting Minutes
+[2022_07_09](https://github.com/postech-dao/cosmos/wiki/%5Bmeeting-minutes%5D-2022_07_09)
