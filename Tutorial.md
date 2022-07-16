@@ -2,7 +2,7 @@ Prerequisites: https://docs.cosmwasm.com/docs/1.0/getting-started/installation/#
 
 We recommend starting with this tutorial https://docs.cosmwasm.com/dev-academy/develop-smart-contract/develop/.
 
-In the tutorial, we interact with the testnet using wasmd and JS CLI. In our project, we will use [cosmr](https://github.com/cosmos/cosmos-rust/tree/main/cosmrs) which is Rust cosmos SDK that creates, signs, and sends transactions.
+In the tutorial, we interact with the testnet using wasmd and JS CLI. In our project, we will use [cosmr](https://github.com/cosmos/cosmos-rust/tree/main/cosmrs) which is Rust cosmos SDK that creates and signs transactions.
 
 https://docs.junonetwork.io/smart-contracts-and-junod-development/tutorial-erc-20 this tutorial is not good.
 
