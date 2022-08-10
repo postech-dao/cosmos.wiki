@@ -18,4 +18,11 @@ docker run --rm -v "$(pwd)":/code
   --mount type=volume,source=registry_cache,target=/usr/local/cargo/registry 
   cosmwasm/rust-optimizer-arm64:0.12.6
 ```
+(if above command does not work, try below command [Added: 220810])
+```
+docker run --rm -v "$(pwd)":/code \
+  --mount type=volume,source="$(basename "$(pwd)")_cache",target=/code/target \
+  --mount type=volume,source=registry_cache,target=/usr/local/cargo/registry \
+  cosmwasm/rust-optimizer-arm64:0.12.6
+```
 * If the original version of the compiled contract is not optimized following the instruction, it is rejected by the network due to the size limitation (i.e., your contract in `/artifacts` directory should be uploaded).
