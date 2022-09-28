@@ -35,3 +35,5 @@ Welcome to the cosmos wiki!
 [2022_09_07](https://github.com/postech-dao/cosmos/wiki/%5Bmeeting-minutes%5D-2022_09_07)
 
 [2022_09_14](https://github.com/postech-dao/cosmos/wiki/%5Bmeeting-minutes%5D-2022_09_15)
+
+[2022_09_21](https://github.com/postech-dao/cosmos/wiki/%5Bmeeting-minutes%5D-2022_09_21)
